@@ -8,8 +8,8 @@
 
 <br/>
 
-[![GitHub](https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github)](https://github.com/YOUR_GITHUB_USERNAME)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](YOUR_LINKEDIN_URL)
+[![GitHub](https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github)](https://github.com/Akm2303)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)]()
 [![Portfolio](https://img.shields.io/badge/Portfolio-Visit-0891B2?style=for-the-badge&logo=googlechrome&logoColor=white)](YOUR_PORTFOLIO_URL)
 
 </div>
@@ -37,7 +37,7 @@ interests:
   - Infrastructure Monitoring
 ```
 
-I am an IT Infrastructure and System Engineer with more than 2 years of experience in system administration, infrastructure management, and enterprise technology environments.
+I am an IT Infrastructure and System Engineer with more than 5 years of experience in system administration, infrastructure management, and enterprise technology environments.
 
 My technical interests focus on designing, implementing, automating, and maintaining scalable infrastructure using modern DevOps and Cloud technologies.
 
